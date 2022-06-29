@@ -1,4 +1,4 @@
-Heres our current plan:
+Here is our current plan:
 
 ![image](https://user-images.githubusercontent.com/37005487/176339880-9a6b6e4e-5243-40b7-8bf1-4757c4fb76dd.png)
 
