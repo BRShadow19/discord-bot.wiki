@@ -1,6 +1,6 @@
 Here is our current plan:
 
-![image](https://user-images.githubusercontent.com/37005487/177048282-a346104e-8736-4207-9be7-2797ea1adaaf.png)
+![image](https://user-images.githubusercontent.com/37005487/177048712-087397f5-d587-40b5-8aac-895ec06dd53f.png)
 
 Upcoming plans:
 1. Now that we have the functionality of the bot, we will start working on other features
