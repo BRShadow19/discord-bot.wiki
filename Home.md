@@ -7,3 +7,4 @@ Upcoming plans:
 
 Other Issues we are working to resolve:
 1. Making it so private youtube playlists can be added to the queue
+2. When the queue is long (say, >50 songs), using the m!queue command results in an error due to a discord message character limit
