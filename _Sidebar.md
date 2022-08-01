@@ -1,0 +1,1 @@
+We recently added a new developer-in-training to our squad too :)
