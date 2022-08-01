@@ -1,6 +1,6 @@
-Here is our current plan:
+Hi Everyone! We recently finished working on the functionality for the discord bot.
 
-![image](https://user-images.githubusercontent.com/37005487/177048712-087397f5-d587-40b5-8aac-895ec06dd53f.png)
+![image](https://user-images.githubusercontent.com/37005487/182199712-9a56b075-1918-4c62-b560-bd88de1c596c.png)
 
 Upcoming plans:
 1. Now that we have the functionality of the bot, we will start working on other features. More information on that to come.
