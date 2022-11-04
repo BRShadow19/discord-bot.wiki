@@ -12,8 +12,8 @@ Use m!list [music | osu | weather | general] for a list of commands in that topi
 * clear: Clears the queue
 * np: Displays the current song
 ## Weather Commands
-* weather [city]: Displays the current weather 
-* forecast [city]: Displays a 6 day forecast ### 
+* weather [city]: Displays the current weather in a city
+* forecast [city]: Displays a 6 day forecast for a city
 ## General Commands
 * time: Gives the time from where the bot is located
 * 8ball: Gives an 8 ball answer to a yes or no question
