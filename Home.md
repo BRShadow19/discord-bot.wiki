@@ -4,3 +4,4 @@
 
 If there's anything you wish to see, feel free to leave a comment and we will try to implement it! -->
 
+The Wiki is currently under construction! Please check out our [commands list](https://github.com/BRShadow19/discord-bot/wiki/Commands) in the meantime.
