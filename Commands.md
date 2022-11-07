@@ -7,7 +7,7 @@ Use m!list [music | osu | weather | general] for a list of commands in that topi
 * resume: Resume the paused song
 * leave: Bot leaves the voice channel
 * queue: See a list of songs in the queue
-* skip: skips the current song
+* skip: Skips the current song
 * shuffle: Shuffles the queue
 * clear: Clears the queue
 * np: Displays the current song
