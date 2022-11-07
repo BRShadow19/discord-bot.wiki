@@ -19,7 +19,8 @@ Use m!list [music | osu | weather | general] for a list of commands in that topi
 * 8ball: Gives an 8 ball answer to a yes or no question
 * joke: Tells a joke (joke list is currently in progress)
 * m!coinflip: Flips a coin
-## osu! Commands (currently set up for the people in our Discord server, you'll need to edit some variables in `osu.py`)
+## osu! Commands 
+*These are currently set up for the people in our Discord server, you'll need to edit some variables in `osu.py`*
 * top [player name]: Gives the user's top 5 pp plays
 * rs [player name]: Gives the user's most recent play
 * user [player name]: Gives the user's profile statistics
